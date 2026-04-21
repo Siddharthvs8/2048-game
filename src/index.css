@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@keyframes tile-appear {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes tile-pop {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes score-bump {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.tile-new {
+  animation: tile-appear 200ms ease forwards;
+}
+
+.tile-merged {
+  animation: tile-pop 200ms ease forwards;
+}
+
+.overlay-fade {
+  animation: fade-in 0.5s ease forwards;
+}
+
+.score-bump {
+  animation: score-bump 200ms ease;
+}
+
+/* Prevent pull-to-refresh and bounce on mobile */
+html, body {
+  overscroll-behavior: none;
+}

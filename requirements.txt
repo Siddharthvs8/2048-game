@@ -1,0 +1,28 @@
+# Node.js Project Dependencies
+# This is a Node.js/JavaScript project, not Python
+# Dependencies are managed through package.json
+#
+# To install dependencies, use:
+#   npm install
+#
+# Core Dependencies:
+# - react@19.2.3
+# - react-dom@19.2.3
+# - clsx@2.1.1
+# - tailwind-merge@3.4.0
+#
+# Dev Dependencies:
+# - typescript@5.9.3
+# - vite@7.2.4
+# - @vitejs/plugin-react@5.1.1
+# - tailwindcss@4.1.17
+# - @tailwindcss/vite@4.1.17
+# - vite-plugin-singlefile@2.3.0
+# - @types/react@19.2.7
+# - @types/react-dom@19.2.3
+# - @types/node@22.19.17
+#
+# For more information, see:
+# - package.json (project dependencies)
+# - https://nodejs.org/
+# - https://docs.npmjs.com/
